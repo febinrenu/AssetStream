@@ -6,6 +6,9 @@ AssetStream is a production-grade platform for managing leased industrial assets
 
 ---
 
+> Case study: [febin-renu.vercel.app/work/assetstream](https://febin-renu.vercel.app/work/assetstream)  
+> Part of the portfolio of [Febin K Renu](https://febin-renu.vercel.app).
+
 ## Tech Stack
 
 | Layer | Technology |
